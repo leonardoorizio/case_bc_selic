@@ -1,8 +1,10 @@
-📊 Data Engineering Case – SELIC Pipeline (Databricks)
+📊 Case Engenharia de Dados – SELIC Pipeline (Databricks)
+
 🇧🇷 Português
+
 Visão Geral
 
-Pipeline de Engenharia de Dados em Databricks, utilizando Medallion Architecture (Bronze, Silver e Gold) para ingestão, tratamento e análise da Taxa SELIC, a partir da API pública do Banco Central do Brasil.
+Pipeline de Engenharia de Dados com Databricks, utilizando Medallion Architecture (Bronze, Silver e Gold) para ingestão, tratamento e análise da Taxa SELIC, a partir da API pública do Banco Central do Brasil.
 
 Projeto focado em boas práticas de mercado, organização de código e dados prontos para consumo analítico.
 
